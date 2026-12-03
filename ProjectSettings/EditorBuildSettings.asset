@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/00. Scenes/Game Main.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/00. Scenes/01. Stage 1/1. Stage 1~3.unity
+    guid: 12551ef68425e2145aff5ac676df7c29
+  - enabled: 1
+    path: Assets/00. Scenes/01. Stage 1/2. Stage 4~6.unity
+    guid: 1b3270232f988564ba46331c04894926
+  - enabled: 1
+    path: Assets/00. Scenes/01. Stage 1/3. Stage 7~9.unity
+    guid: c1f874e6910ce3d44b43a3895d10b53d
+  - enabled: 1
+    path: Assets/00. Scenes/01. Stage 1/4. Stage 10~12.unity
+    guid: 917a3e08604e61d4a8c00c3cf0fbe508
+  - enabled: 1
+    path: Assets/00. Scenes/01. Stage 1/5. Stage 13~15.unity
+    guid: 03b7539275d685241b3e51001a1c7c87
+  - enabled: 1
+    path: Assets/00. Scenes/02. Stage 2/1. Stage 16~18.unity
+    guid: 179ce99630a4e874bb3e1f419cd1644b
+  - enabled: 1
+    path: Assets/00. Scenes/02. Stage 2/2. Stage  19~21.unity
+    guid: 7e8e4e5a0bb7ad441823f852494ebb34
+  - enabled: 1
+    path: Assets/00. Scenes/02. Stage 2/3. Stage  22~24.unity
+    guid: 0f353939ac67df34d8dc5a329e3d0148
+  - enabled: 1
+    path: Assets/00. Scenes/02. Stage 2/4. Stage  25~27.unity
+    guid: 45138afd65663d741a07760bbd73a707
+  - enabled: 1
+    path: Assets/00. Scenes/02. Stage 2/5. Stage  28~30.unity
+    guid: ce5df98769058d3488bfb7afe2a28f49
+  - enabled: 1
+    path: Assets/00. Scenes/03. Stage 3/1. Stage 31~33.unity
+    guid: 272d8fcc6e2c2394ebe4d57f9b65d5bc
+  - enabled: 1
+    path: Assets/00. Scenes/03. Stage 3/2. Stage 34~36.unity
+    guid: 9ad8eeeef8479e44c91fd818879d86a8
+  - enabled: 1
+    path: Assets/00. Scenes/03. Stage 3/3. Stage 37~39.unity
+    guid: 33b93585c9032ed40b77bf29c1ecd567
+  - enabled: 1
+    path: Assets/00. Scenes/03. Stage 3/4. Stage 40~42.unity
+    guid: a3d5bc13cffc9db43aafaf03c229f11b
+  - enabled: 1
+    path: Assets/00. Scenes/03. Stage 3/5. Stage 43~45.unity
+    guid: f1a762099711381458e3c570024e65e1
+  - enabled: 1
+    path: Assets/00. Scenes/04. Stage 4/1. Stage 46 ~ 48.unity
+    guid: 82ad755ebb581434a974c36c32713eba
+  - enabled: 1
+    path: Assets/00. Scenes/04. Stage 4/2. Stage 49 ~ 51.unity
+    guid: 01e5a5d5beb69e14f8c4cbfe3a3dd111
+  - enabled: 1
+    path: Assets/00. Scenes/04. Stage 4/3. Stage 52 ~ 54.unity
+    guid: 0cc5a8b38be8da24fbc19452d71568ba
+  - enabled: 1
+    path: Assets/00. Scenes/04. Stage 4/4. Stage 55 ~ 57.unity
+    guid: 13bcd34782be45a48b15514e6343cc99
+  - enabled: 1
+    path: Assets/00. Scenes/04. Stage 4/5. Stage 58 ~ 60.unity
+    guid: 40c8e4a975d8dcd4f8c067bc56923462
+  - enabled: 1
+    path: Assets/00. Scenes/05. Stage 5/1. Stage 61 ~ 63.unity
+    guid: 4aeffd060b1d8b6478ace3a4b925130f
+  - enabled: 1
+    path: Assets/00. Scenes/05. Stage 5/2. Stage 64 ~ 66.unity
+    guid: 1295ffa0c69a98d41ad9bb852f045c8e
+  - enabled: 1
+    path: Assets/00. Scenes/05. Stage 5/3. Stage 67 ~ 69.unity
+    guid: 7b5a5b9a2432e7d41b7b84bc958ee1a3
+  - enabled: 1
+    path: Assets/00. Scenes/05. Stage 5/4. Stage 70 ~ 72.unity
+    guid: d33542ab8c1a1d14d9593c51b12f2f28
+  - enabled: 1
+    path: Assets/00. Scenes/05. Stage 5/5. Stage 73 ~ 75.unity
+    guid: 5d309608947e0ae40ac48f3686b6dd18
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Animated Fire Fake
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: -1035639474481569658, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: 1336307426118359630, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: 2654348192842677534, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: -4814054957008696703, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: -5890256669918761557, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: 8237166582151995138, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: 620797534033013645, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: 3066861356336062303, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: 620797534033013645, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: 8237166582151995138, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: -5890256669918761557, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: -4814054957008696703, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: 2654348192842677534, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: 1336307426118359630, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  - {fileID: -1035639474481569658, guid: 933fec3fd58b61440ad0dd7f0a660bda, type: 3}
+  m_MinSpeed: 12.5
+  m_MaxSpeed: 12.5
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 1
+  m_TileAnimationFlags: 4
